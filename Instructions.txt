@@ -1,0 +1,116 @@
+Logic-Based Chatbot - Instructions
+
+Authors:
+Alamay, Carl Justine S.
+Ang, Czarina Damienne N.
+Culanag, Saimon Russel W.
+Esteban, Janina Angela M.
+Marinas, Carl Mervyn G.
+
+----------------------------
+
+A. Requirements
+
+Make sure you have the following installed:
+1. Python
+2. SWI-Prolog (https://www.swi-prolog.org/Download.html)
+3. pyswip Python package (run "pip install pyswip" in terminal)
+
+----------------------------
+
+B. Files Included
+
+source.py - The main chatbot interface in Python
+db.pl - The Prolog knowledge base
+Project Report.pdf - The report for the chatbot
+
+----------------------------
+
+C. How to Run the Program
+
+1. Open a terminal or command prompt in the project folder.
+2. Run the Python chatbot with "python source.py"
+3. You should see:
+
+<?>     You made it... You're curious, aren't you?
+
+Important Note: Remember to end the sentence with "." if it is a statement, and end the sentence with "?" if it is a question.
+To exit, simply type "exit" or "bye".
+
+>
+
+4. Begin chatting with the bot!
+
+----------------------------
+
+D. Input Guidelines
+
+- Use periods (.) to assert facts:
+    - Bob is the father of Alice.
+    - Alice and James are siblings.
+
+- Use question marks (?) to ask about relationships:
+    - Who is the father of Alice?
+    - Are Alice and James siblings?
+
+- To exit:
+    - Type `exit` or `bye`
+
+----------------------------
+
+E. Test case for creating an entire family lineage.
+
+Assertions:
+
+Define the founding generation, or grandparents:
+
+Robert is the father of Charles.
+Linda is the mother of Charles.
+Robert and Linda are the parents of Charles.
+Robert is the father of Lisa.
+Linda is the mother of Lisa.
+Robert and Linda are the parents of Lisa.
+Charles and Lisa are siblings.
+Mark is a brother of Lisa.
+
+Define the next generation, or the parents:
+
+Charles is the father of Alice.
+Maria is the mother of Alice.
+Charles and Maria are the parents of Alice.
+Charles is the father of Tom.
+Maria is the mother of Tom.
+Charles and Maria are the parents of Tom.
+
+Add sibling's family, or the aunt and uncle:
+
+Lisa is the mother of Carol.
+Mark is the father of Carol.
+
+Define the children:
+
+Tom is a son of Maria.
+Alice is a daughter of Maria.
+Carol is a daughter of Lisa.
+
+Queries:
+
+Who is the mother of Alice?
+Who is the father of Tom?
+Who are the siblings of Tom?
+Who are the children of Charles?
+Who is the grandmother of Tom?
+Who is the grandfather of Tom?
+Who is the aunt of Tom?
+Who is the uncle of Carol?
+
+Yes or No queries:
+
+Is Charles the father of Tom?
+Is Maria the mother of Alice?
+Is Robert the grandfather of Alice?
+Is Lisa the aunt of Tom?
+Is Mark the uncle of Carol?
+
+
+----------------------------
